@@ -4,7 +4,7 @@
 3. hoisting is allowed and but cannot be accessible before declaration - because of the exeution context and TDZ temporal dead zone
 **/
 
-//hoistingg is allowed and can be accessible example
+//hoistingg is allowed and cannot be accessible example
 console.log(name);
 
 let name;
