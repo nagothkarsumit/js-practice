@@ -19,7 +19,7 @@ console.log(age);
 // redeclaration is not allowed throws error
 let id = 200;
 console.log(id);
-let id = 300;
-let id = 500;
+//let id = 300;
+//let id = 500;
 
 console.log(id);

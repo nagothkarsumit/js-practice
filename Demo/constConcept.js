@@ -19,7 +19,7 @@ console.log(age);
 // redeclaration is not allowed throws error
 const id = 200;
 console.log(id);
-const id = 300;
-const id = 500;
+//const id = 300;
+//const id = 500;
 
 console.log(id);
