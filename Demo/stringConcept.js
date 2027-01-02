@@ -26,7 +26,7 @@ console.log(str === a); //true -- as it points to the same reference in heap mem
 let b = 'sum' + 'it' + '1';
 console.log(str === b); //false -- as it points to different reference in heap memory
 
-let c = new String('Sumit');
+let c = new String('Sumit'); //it creates the new object in heap memory
 console.log(str === c); //false -- as it points to different reference in heap memory
 console.log(str == c); //true -- as it compares the values
 
